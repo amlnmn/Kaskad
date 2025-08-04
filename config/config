@@ -1,0 +1,8 @@
+[general]
+pvss_path = "C:/Sybcom/Kaskad/3.18"
+proj_path = "C:/Sybcom/Kaskad/GitTest/GitTest"
+proj_version = "3.18"
+langs = "ru_RU.utf8"
+[ui]
+versionControl = "git"
+defaultFont = "Noto Sans"
